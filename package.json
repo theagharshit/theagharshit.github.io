@@ -13,7 +13,7 @@
     "check:all": "astro check && astro build && npm run check:html && npm run check:links"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/sitemap": "^3.7.7",
     "astro": "^7.4.12"
   },
   "devDependencies": {
